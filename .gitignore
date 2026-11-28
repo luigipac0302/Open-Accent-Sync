@@ -1,0 +1,19 @@
+# Build output and local files (the .exe goes in GitHub Releases, not in the repository)
+*.exe
+*.obj
+*.pdb
+bin/
+obj/
+
+# Local settings and logs
+config.json
+sync.log
+install.log
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.user
